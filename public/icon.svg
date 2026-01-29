@@ -1,0 +1,37 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="26" y1="22" x2="154" y2="158" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB923C" />
+      <stop offset="0.55" stop-color="#F97316" />
+      <stop offset="1" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="180" height="180" rx="40" fill="url(#bg)" />
+
+  <!-- subtle highlight -->
+  <path
+    d="M32 36C32 30.4772 36.4772 26 42 26H116C128.15 26 138 35.8497 138 48V54C138 59.5228 133.523 64 128 64H54C41.8497 64 32 54.1503 32 42V36Z"
+    fill="white"
+    opacity="0.14"
+  />
+
+  <!-- EV car mark -->
+  <g transform="translate(0 2)">
+    <!-- roof -->
+    <path d="M66 84L84 64H112L130 84Z" fill="white" opacity="0.96" />
+    <!-- body -->
+    <rect x="42" y="84" width="96" height="44" rx="22" fill="white" />
+    <!-- wheels -->
+    <circle cx="66" cy="128" r="10" fill="#EA580C" opacity="0.25" />
+    <circle cx="114" cy="128" r="10" fill="#EA580C" opacity="0.25" />
+    <circle cx="66" cy="128" r="6.5" fill="url(#bg)" opacity="0.55" />
+    <circle cx="114" cy="128" r="6.5" fill="url(#bg)" opacity="0.55" />
+
+    <!-- lightning bolt inside -->
+    <path
+      d="M100 90L92 104H104L96 120L120 100H108L114 90H100Z"
+      fill="#F97316"
+    />
+  </g>
+</svg>
